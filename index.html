@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BAGFOOT | Launching Soon – Premium Collection 2026.</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    height:100vh;
+    font-family:'Poppins', sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #d7ccc8, #f5f0ea, #e6dccf);
+    background-size: 300% 300%;
+    animation: gradientMove 8s ease infinite;
+    overflow:hidden;
+}
+
+/* Background Animation */
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Main Container */
+.container{
+    width:90%;
+    max-width:900px;
+    padding:60px;
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(15px);
+    border-radius:25px;
+    box-shadow:0 25px 60px rgba(0,0,0,0.15);
+    text-align:center;
+    animation: fadeIn 1.5s ease;
+}
+
+/* Fade Animation */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* Brand Name */
+.logo{
+    font-family:'Playfair Display', serif;
+    font-size:50px;
+    letter-spacing:6px;
+    margin-bottom:15px;
+    color:#2c2c2c;
+}
+
+/* Tagline */
+.tagline{
+    font-size:14px;
+    letter-spacing:3px;
+    margin-bottom:40px;
+    color:#777;
+}
+
+/* Heading */
+h2{
+    font-size:28px;
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+/* Description */
+.description{
+    font-size:15px;
+    line-height:1.7;
+    color:#555;
+    max-width:600px;
+    margin:0 auto 40px auto;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    border-radius:40px;
+    text-decoration:none;
+    font-size:14px;
+    letter-spacing:1px;
+    transition:0.3s ease;
+    background:#111;
+    color:#fff;
+}
+
+.btn:hover{
+    background:#333;
+    transform:translateY(-5px);
+}
+
+/* Footer */
+footer{
+    margin-top:50px;
+    font-size:12px;
+    color:#888;
+}
+
+/* Mobile */
+@media(max-width:600px){
+    .container{
+        padding:40px 25px;
+    }
+    .logo{
+        font-size:34px;
+    }
+    h2{
+        font-size:22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="logo">BAGFOOT</div>
+
+    <h2>Website Under Maintenance</h2>
+
+    <p class="description">
+        We are crafting a refined digital experience for our premium footwear collection.</p>
+
+    <a href="#" class="btn">Launching Soon – Premium Collection 2026.</a>
+
+    <footer>
+        © 2026 BAGFOOT. All Rights Reserved.
+    </footer>
+</div>
+
+</body>
+</html>
